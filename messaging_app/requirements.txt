@@ -1,5 +1,5 @@
 asgiref==3.9.1
-Django==5.2.4
+Django==5.2.8
 django-cors-headers==4.7.0
 django-csp==4.0
 django-environ==0.12.0
